@@ -20,3 +20,6 @@ Atualização: seleção livre da fase inicial pelo anfitrião, tela de vitória
 
 ## Expansão
 14 fases; fases 8–13 com extensão dobrada e obstáculos reordenados. Fase 14: Cavaleiro do Trovão, 180 HP, ataques mais rápidos, heróis com dano dobrado. Após a fase 7, o anfitrião pode continuar para a fase 8.
+
+## Expansão 21 fases
+Fases 15–20 com o dobro da extensão de 8–13. Fase 21: Princesa do Caos, ondas rosas e chuva de energia com aviso. Heróis inativos imunes.
