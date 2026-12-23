@@ -12,3 +12,6 @@ Sprites de raízes, caixas e portal. Três vidas por jogador a cada fase; quedas
 
 ## Fase 7
 Arena cooperativa, ataques com E, alcance de 333 unidades, chefe com 100 pontos e ondas sombrias.
+
+## 1 a 4 jogadores
+Todos os participantes escolhem um herói e ficam prontos. Ao iniciar, os heróis livres são distribuídos em ordem de entrada. Use 1–4 ou clique no cartão de vidas de um herói seu para alternar. Os demais ficam onde estavam. Em caso de desconexão, a sala volta à seleção. Terra possui oito novos quadros de caminhada.
