@@ -9,3 +9,6 @@ Sprites individuais dos quatro guardiões, duas poses de corrida, pose de poder 
 
 ## Atualização
 Sprites de raízes, caixas e portal. Três vidas por jogador a cada fase; quedas retornam ao início, e ao esgotar vidas o anfitrião reinicia a fase.
+
+## Fase 7
+Arena cooperativa, ataques com E, alcance de 333 unidades, chefe com 100 pontos e ondas sombrias.
