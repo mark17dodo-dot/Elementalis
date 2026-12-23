@@ -23,3 +23,5 @@ Atualização: seleção livre da fase inicial pelo anfitrião, tela de vitória
 
 ## Expansão 21 fases
 Fases 15–20 com o dobro da extensão de 8–13. Fase 21: Princesa do Caos, ondas rosas e chuva de energia com aviso. Heróis inativos imunes.
+
+Expansão: 29 fases, arqueiro e rei, efeitos de forma suprema na fase 29. Testes de sintaxe realizados; multiplayer não testado.
