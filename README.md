@@ -6,3 +6,6 @@ Envie o conteúdo desta pasta para a raiz do repositório GitHub. No Render, esc
 
 ## Edição animada
 Sprites individuais dos quatro guardiões, duas poses de corrida, pose de poder e partículas animadas sincronizadas pelo servidor.
+
+## Atualização
+Sprites de raízes, caixas e portal. Três vidas por jogador a cada fase; quedas retornam ao início, e ao esgotar vidas o anfitrião reinicia a fase.
