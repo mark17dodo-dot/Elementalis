@@ -17,3 +17,6 @@ Arena cooperativa, ataques com E, alcance de 333 unidades, chefe com 100 pontos 
 Todos os participantes escolhem um herói e ficam prontos. Ao iniciar, os heróis livres são distribuídos em ordem de entrada. Use 1–4 ou clique no cartão de vidas de um herói seu para alternar. Os demais ficam onde estavam. Em caso de desconexão, a sala volta à seleção. Terra possui oito novos quadros de caminhada.
 
 Atualização: seleção livre da fase inicial pelo anfitrião, tela de vitória e novos sprites da Caveira.
+
+## Expansão
+14 fases; fases 8–13 com extensão dobrada e obstáculos reordenados. Fase 14: Cavaleiro do Trovão, 180 HP, ataques mais rápidos, heróis com dano dobrado. Após a fase 7, o anfitrião pode continuar para a fase 8.
