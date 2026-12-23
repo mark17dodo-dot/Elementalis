@@ -3,3 +3,6 @@ Node.js 18+. Execute npm install e npm start; abra http://localhost:3000. Para i
 
 ## Publicação com Blueprint
 Envie o conteúdo desta pasta para a raiz do repositório GitHub. No Render, escolha New > Blueprint, conecte o repositório e confirme a implantação. O render.yaml configura o serviço automaticamente.
+
+## Edição animada
+Sprites individuais dos quatro guardiões, duas poses de corrida, pose de poder e partículas animadas sincronizadas pelo servidor.
